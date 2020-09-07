@@ -1,6 +1,7 @@
 Flask, Python, HTML, CSS, JS, PHP
 
 Database schema
+
 `User`
 
 *   email
