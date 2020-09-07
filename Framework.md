@@ -3,28 +3,30 @@ Flask, Python, HTML, CSS, JS, PHP
 Database schema
 `User`
 
-`  email`
+  `  email`
 
-`  username`
+  `  username`
 
-`  password`
+  `  password`
 
-`  posts`
+  `  posts`
 
-`  users (connections maybe? other users they're related to)`
+  `  users (connections maybe? other users they're related to)`
+
+  `  profile-pic`
 
 
 `Post`
 
-`  text`
+  `  text`
 
-`  picture (png)`
+  `  picture (png)`
 
-`  level-of-privacy (can the whole photo club see it? Or just their friends?)`
+  `  level-of-privacy (can the whole photo club see it? Or just their friends?)`
 
-`  push? (email notification?)`
+  `  push? (email notification?)`
 
-`  date/time`
+  `  date/time`
 
 
 features:
